@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-01T06:50:57+00:00",
+ "updated": "2026-12-01T22:40:40+00:00",
  "rows": [
+  {
+   "date": "2026-11-30",
+   "time": "22:58",
+   "category": "Einsatz",
+   "keyword": "hps1",
+   "event": "Person in Notlage auf Parkdeck",
+   "street": "Rundestraße",
+   "district": "Mitte",
+   "remarks": ""
+  },
+  {
+   "date": "2026-11-30",
+   "time": "00:10",
+   "category": "Einsatz",
+   "keyword": "vs",
+   "event": "Wachbesetzung FRW 1",
+   "street": "Weidendamm",
+   "district": "Nordstadt",
+   "remarks": ""
+  },
+  {
+   "date": "2026-11-29",
+   "time": "23:44",
+   "category": "Einsatz",
+   "keyword": "b3/manv10",
+   "event": "Brand Studentenwohnheim",
+   "street": "Wilhelm-Busch-Straße",
+   "district": "Nordstadt",
+   "remarks": "FG SpMe"
+  },
+  {
+   "date": "2026-11-29",
+   "time": "23:44",
+   "category": "Einsatz",
+   "keyword": "b3/manv10",
+   "event": "Brand Studentenwohnheim",
+   "street": "Wilhelm-Busch-Straße",
+   "district": "Nordstadt",
+   "remarks": "FG LöWaRü"
+  },
+  {
+   "date": "2026-11-28",
+   "time": "10:20",
+   "category": "Einsatz",
+   "keyword": "b1",
+   "event": "RWM in Arztpraxis",
+   "street": "Fernroder Straße",
+   "district": "Mitte",
+   "remarks": ""
+  },
   {
    "date": "2026-11-26",
    "time": "15:50",
