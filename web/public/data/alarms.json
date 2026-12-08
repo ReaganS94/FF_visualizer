@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-08T04:59:44+00:00",
+ "updated": "2026-12-08T15:31:15+00:00",
  "rows": [
+  {
+   "date": "2026-12-04",
+   "time": "20:25",
+   "category": "Einsatz",
+   "keyword": "b1",
+   "event": "Feuer in Wohnung",
+   "street": "Schwarzer Bär",
+   "district": "Linden-Süd",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-04",
+   "time": "16:15",
+   "category": "Einsatz",
+   "keyword": "vs",
+   "event": "Brandsicherheitswache",
+   "street": "Weihnachtsmarkt",
+   "district": "Mitte",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-01",
+   "time": "17:25",
+   "category": "Einsatz",
+   "keyword": "b1",
+   "event": "Rauchentwicklung aus Keller",
+   "street": "Andreaestraße",
+   "district": "Mitte",
+   "remarks": ""
+  },
   {
    "date": "2026-11-30",
    "time": "22:58",
