@@ -15,8 +15,11 @@ If the site suddenly shows far fewer rows for a year than we have, nothing is re
 import argparse
 import datetime as dt
 import html
+import http.client
 import json
 import sys
+import time
+import urllib.error
 import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
@@ -97,10 +100,22 @@ def parse(page):
     return out
 
 
+RETRY_WAITS = (60, 180, 360)  # seconds; the site is sometimes unreachable for a few minutes
+
+
 def fetch(params=""):
     req = urllib.request.Request(URL + params, headers={"User-Agent": "FF_visualizer (github.com/ReaganS94/FF_visualizer)"})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        return resp.read().decode("utf-8")
+    for wait in (*RETRY_WAITS, None):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                return resp.read().decode("utf-8")
+        except (OSError, http.client.HTTPException) as e:
+            # A 4xx answer (e.g. page moved, access refused) won't get better by asking again.
+            refused = isinstance(e, urllib.error.HTTPError) and e.code < 500
+            if refused or wait is None:
+                raise
+            print(f"Website not reachable ({e}), trying again in {wait} s", flush=True)
+            time.sleep(wait)
 
 
 def key(row):

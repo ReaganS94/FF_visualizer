@@ -10,6 +10,7 @@ with the weather, the Hannover 96 home games and the map positions of new street
 - `scraper/scrape.py`: reads the activity table and syncs it into `web/public/data/alarms.json`. Standard
   library only. For each fetched year the site's rows replace ours, so corrections on the site don't
   leave duplicates; if the site suddenly shows far fewer rows for a year, nothing is removed.
+  If the site can't be reached, it tries again up to three times over about ten minutes before the run fails.
 - `scraper/weather.py`: daily weather for Hannover from Open-Meteo into `web/public/data/weather.json`, including the
   forecast for today and the next six days and a weather code per day for the outlook's symbols (if the codes
   can't be loaded, the rest is saved without them).
