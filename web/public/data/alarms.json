@@ -1,6 +1,306 @@
 {
- "updated": "2027-01-01T22:14:25+00:00",
+ "updated": "2027-01-02T11:30:54+00:00",
  "rows": [
+  {
+   "date": "2027-01-01",
+   "time": "02:12",
+   "category": "Einsatz",
+   "keyword": "b2",
+   "event": "Wohnungsbrand mit Menschengefährdung",
+   "street": "Charlottenstraße",
+   "district": "Linden-Süd",
+   "remarks": ""
+  },
+  {
+   "date": "2027-01-01",
+   "time": "02:00",
+   "category": "Einsatz",
+   "keyword": "b",
+   "event": "brennt Papierhaufen",
+   "street": "Blumenauer Straße",
+   "district": "Linden-Mitte",
+   "remarks": ""
+  },
+  {
+   "date": "2027-01-01",
+   "time": "01:45",
+   "category": "Einsatz",
+   "keyword": "b",
+   "event": "brennt Gerümpel, Pol v Ort",
+   "street": "Wittekindstraße",
+   "district": "Linden-Mitte",
+   "remarks": ""
+  },
+  {
+   "date": "2027-01-01",
+   "time": "01:14",
+   "category": "Einsatz",
+   "keyword": "b",
+   "event": "brennt Schuppen / Unterstand",
+   "street": "Alleestraße",
+   "district": "Nordstadt",
+   "remarks": ""
+  },
+  {
+   "date": "2027-01-01",
+   "time": "01:01",
+   "category": "Einsatz",
+   "keyword": "b",
+   "event": "Containerbrand",
+   "street": "Ricklinger Straße",
+   "district": "Linden-Süd",
+   "remarks": ""
+  },
+  {
+   "date": "2027-01-01",
+   "time": "00:55",
+   "category": "Einsatz",
+   "keyword": "b",
+   "event": "brennt an Wache 1",
+   "street": "Weidendamm",
+   "district": "Nordstadt",
+   "remarks": ""
+  },
+  {
+   "date": "2027-01-01",
+   "time": "00:40",
+   "category": "Einsatz",
+   "keyword": "b",
+   "event": "Gerümpelbrand",
+   "street": "Lichtenbergplatz",
+   "district": "Linden-Mitte",
+   "remarks": ""
+  },
+  {
+   "date": "2027-01-01",
+   "time": "00:31",
+   "category": "Einsatz",
+   "keyword": "b",
+   "event": "Mülltonnebrand",
+   "street": "Tonstraße",
+   "district": "Linden-Süd",
+   "remarks": ""
+  },
+  {
+   "date": "2027-01-01",
+   "time": "00:17",
+   "category": "Einsatz",
+   "keyword": "o",
+   "event": "BMA-Alarm",
+   "street": "Am Martstall",
+   "district": "Mitte",
+   "remarks": ""
+  },
+  {
+   "date": "2027-01-01",
+   "time": "00:15",
+   "category": "Einsatz",
+   "keyword": "b",
+   "event": "Feuer im Durchgang; Holzdecke brennt",
+   "street": "Spinnereistraße",
+   "district": "Linden-Mitte",
+   "remarks": ""
+  },
+  {
+   "date": "2027-01-01",
+   "time": "00:01",
+   "category": "Einsatz",
+   "keyword": "b",
+   "event": "E-Scooter und Fahrräder brennen",
+   "street": "Küchengarten",
+   "district": "Linden-Mitte",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-31",
+   "time": "23:01",
+   "category": "Einsatz",
+   "keyword": "b",
+   "event": "Containerbrand im Innenhof",
+   "street": "Elisenstraße",
+   "district": "Linden-Nord",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-31",
+   "time": "23:01",
+   "category": "Einsatz",
+   "keyword": "b",
+   "event": "Containerbrand",
+   "street": "Ottenstraße",
+   "district": "Linden-Nord",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-31",
+   "time": "19:14",
+   "category": "Einsatz",
+   "keyword": "b",
+   "event": "Containerbrand",
+   "street": "Johannsenstraße",
+   "district": "Mitte",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-31",
+   "time": "17:00",
+   "category": "Einsatz",
+   "keyword": "vs",
+   "event": "Silvesterbereitschaft",
+   "street": "Teichstraße",
+   "district": "Linden-Mitte",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-30",
+   "time": "21:26",
+   "category": "Einsatz",
+   "keyword": "b1",
+   "event": "RWM // Rauch und Flammen",
+   "street": "Elisenstraße",
+   "district": "Linden-Nord",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-30",
+   "time": "20:06",
+   "category": "Einsatz",
+   "keyword": "b1",
+   "event": "Unklarer Brandgeruch",
+   "street": "Raschplatz",
+   "district": "Mitte",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-30",
+   "time": "17:26",
+   "category": "Einsatz",
+   "keyword": "b1",
+   "event": "RWM & Brandgeruch",
+   "street": "Calenberger Straße",
+   "district": "Calenberger Neustadt",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-29",
+   "time": "10:09",
+   "category": "Einsatz",
+   "keyword": "bi2",
+   "event": "brennt Müllfahrzeug",
+   "street": "Warnemünder Weg",
+   "district": "Kleefeld",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-26",
+   "time": "16:13",
+   "category": "Einsatz",
+   "keyword": "b1",
+   "event": "Rauchwarnmelder",
+   "street": "Kötnerholzweg",
+   "district": "Linden-Nord",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-22",
+   "time": "01:10",
+   "category": "Einsatz",
+   "keyword": "b1",
+   "event": "Rauchentwicklung aus Kiosk",
+   "street": "Gerberstraße",
+   "district": "Calenberger Neustadt",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-20",
+   "time": "15:25",
+   "category": "Einsatz",
+   "keyword": "b1",
+   "event": "Rauch aus Gewerbeobjekt",
+   "street": "Davenstedter Straße",
+   "district": "Linden-Mitte",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-19",
+   "time": "15:42",
+   "category": "Einsatz",
+   "keyword": "hm2",
+   "event": "Person unter Stadtbahn",
+   "street": "Kröpcke [U]",
+   "district": "Mitte",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-16",
+   "time": "01:13",
+   "category": "Einsatz",
+   "keyword": "b1",
+   "event": "Flammen aus Fenstern",
+   "street": "Weckenstraße",
+   "district": "Linden-Nord",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-13",
+   "time": "19:56",
+   "category": "Einsatz",
+   "keyword": "b1",
+   "event": "Rauchwarnmelder",
+   "street": "Striehlstraße",
+   "district": "Mitte",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-13",
+   "time": "12:35",
+   "category": "Einsatz",
+   "keyword": "bi2",
+   "event": "LKW-Brand",
+   "street": "BAB 2 Bothf -> Lgh",
+   "district": "Bothfeld",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-12",
+   "time": "20:46",
+   "category": "Einsatz",
+   "keyword": "b1",
+   "event": "BMA-Alarm",
+   "street": "Posthornstraße",
+   "district": "Linden-Süd",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-12",
+   "time": "17:08",
+   "category": "Einsatz",
+   "keyword": "b1",
+   "event": "Rauchwarnmelder",
+   "street": "Ubbenstraße",
+   "district": "Mitte",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-10",
+   "time": "22:35",
+   "category": "Einsatz",
+   "keyword": "o",
+   "event": "BMA-Alarm",
+   "street": "Davenstedter Straße",
+   "district": "Linden-Mitte",
+   "remarks": ""
+  },
+  {
+   "date": "2026-12-10",
+   "time": "21:03",
+   "category": "Einsatz",
+   "keyword": "b1",
+   "event": "Rauchwarnmelder",
+   "street": "Haspelmathstraße",
+   "district": "Linden-Süd",
+   "remarks": ""
+  },
   {
    "date": "2026-12-04",
    "time": "20:25",

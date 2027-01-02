@@ -15,6 +15,10 @@
 52.37369,
 9.71012
 ],
+"Alleestraße|Nordstadt": [
+52.39032,
+9.70893
+],
 "Allerweg|Linden-Süd": [
 52.36197,
 9.71861
@@ -40,6 +44,7 @@
 52.37386,
 9.73045
 ],
+"Am Martstall|Mitte": null,
 "Am Taubenfelde|Mitte": [
 52.37918,
 9.72733
@@ -81,6 +86,7 @@
 9.80442
 ],
 "BAB 2 AK Ost -> AK Buchholz|Misburg-Süd": null,
+"BAB 2 Bothf -> Lgh|Bothfeld": null,
 "BAB 2 Bothfeld -> Berlin|Sahlkamp": null,
 "BAB 2 Langenhagen -> Bothfeld|Bothfeld": null,
 "Badenstedter Straße|Badenstedt": [
@@ -211,6 +217,10 @@
 "Bünteweg|Kirchrode": [
 52.35471,
 9.7964
+],
+"Calenberger Straße|Calenberger Neustadt": [
+52.37,
+9.72621
 ],
 "Carl-Neuberg-Straße|Groß-Buchholz": [
 52.38424,
@@ -663,6 +673,7 @@
 52.37512,
 9.74289
 ],
+"Johannsenstraße|Mitte": null,
 "Juister Weg|List": [
 52.39753,
 9.74368
@@ -950,6 +961,10 @@
 "Osterstraße|Mitte": [
 52.36897,
 9.74003
+],
+"Ottenstraße|Linden-Nord": [
+52.37509,
+9.70939
 ],
 "Otto-Brenner-Straße|Mitte": [
 52.37793,
@@ -1275,6 +1290,10 @@
 "Walter-Flex-Straße|List": [
 52.40286,
 9.77825
+],
+"Warnemünder Weg|Kleefeld": [
+52.37707,
+9.79627
 ],
 "Washingtonweg|Mittelfeld": [
 52.33357,
